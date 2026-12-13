@@ -25,7 +25,7 @@ export const landing: Landing = {
     '2026-09-13-glossy-ibis',
     '2026-10-31-eastern-spot-billed-duck-3',
     '2026-09-27-oriental-magpie-robin-1',
-    '2026-09-13-pied-bushchat-2',
+    '2026-11-02-mallard-9',
     '2026-09-13-common-myna',
     '2026-09-13-gray-wagtail',
     '2026-10-04-brahminy-kite',

@@ -76,4 +76,8 @@ export const species = {
   'common-pochard': { name: 'Common Pochard', ebird: 'compoc' },
   'eurasian-wigeon': { name: 'Eurasian Wigeon', ebird: 'eurwig' },
   'large-billed-crow': { name: 'Large-billed Crow', ebird: 'labcro1' },
+  'eurasian-tree-sparrow': { name: 'Eurasian Tree Sparrow', ebird: 'eutspa' },
+  'mallard': { name: 'Mallard', ebird: 'mallar3' },
+  'mandarin-duck': { name: 'Mandarin Duck', ebird: 'manduc' },
+  'varied-tit': { name: 'Varied Tit', ebird: 'vartit1' },
 } satisfies Record<string, { name: string; ebird: string }>;
